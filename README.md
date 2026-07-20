@@ -122,7 +122,7 @@ python run.py --country <COUNTRY> --pillar <PILLARS> [options]
 
 Round 1 (mandatory): **Singapore (SG)**, **Australia (AU)**, **Malaysia (MY)**
 
-Final round (prepared): Thailand, China, India, Indonesia, Russia, Lao PDR, Mongolia, Timor-Leste
+Final round (architecture ready): Thailand, China, India, Indonesia, Russia, Lao PDR, Mongolia, Timor-Leste — country codes, OCR language support, and multilingual translation scaffolding in place. Portal crawling URLs to be configured upon advancement.
 
 ### Pillars Supported
 
