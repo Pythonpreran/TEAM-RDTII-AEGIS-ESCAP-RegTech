@@ -1,0 +1,165 @@
+# RDTII 2.1 Pillar 6 — Cross-Border Data Policies (mandatory pillar)
+# Source: ESCAP Regulatory Data and Trade Integration Index (RDTII) 2.1, Round 1
+# Database. Consumed by the framework-agnostic Indicator Engine
+# (src/aegis/indicators). See indicators/README.md for the schema. A missing
+# required field is rejected with MissingFieldError naming the field (R9.6).
+#
+# Indicator id convention: P6-I# (6.1 -> P6-I1 ... 6.4 -> P6-I4).
+# Scoring exception (all indicators): government data is not scored.
+framework: "RDTII 2.1"                  # required
+pillar: 6                                # required
+name: "Cross-Border Data Policies"       # required
+indicators:                              # required, non-empty
+
+  - id: "P6-I1"                          # 6.1
+    name: "Ban and local processing requirements"
+    definition: >
+      Laws that ban the cross-border transfer of data and/or require that data
+      be processed locally within the country's territory. The processing
+      restriction prohibits sending data abroad for handling. Government data is
+      not scored under this indicator.
+    keywords:
+      - "cross-border transfer"
+      - "cross border transfer"
+      - "transfer outside"
+      - "shall not transfer"
+      - "must not transfer"
+      - "processed locally"
+      - "processed within the country"
+      - "local processing requirement"
+      - "transfer any personal data"
+      - "transfer of personal data"
+      - "shall not be transferred"
+      - "discloses personal information"
+      - "overseas recipient"
+      - "disclosure of personal information"
+    deontic_signals:
+      mandatory: ["shall not", "must not", "prohibited from", "shall", "required to", "must"]
+      advisory: ["should consider", "recommended", "encouraged", "may"]
+    few_shot_examples:
+      - text: "Personal data of citizens shall not be transferred outside the territory and must be processed within the country."
+        finding: "YES"
+        reasoning: "Explicit ban on cross-border transfer combined with a mandatory local-processing requirement (shall not / must)."
+      - text: "Operators are encouraged to process data locally where feasible."
+        finding: "NO"
+        reasoning: "Advisory phrasing ('encouraged', 'where feasible') imposes no binding ban or local-processing obligation."
+
+  - id: "P6-I2"                          # 6.2
+    name: "Local storage requirements"
+    definition: >
+      Laws requiring that certain data be stored on servers physically located
+      within the country's territory (data localization through a storage
+      mandate). Government data is not scored under this indicator.
+    keywords:
+      - "stored within the country"
+      - "stored on servers located"
+      - "servers physically located"
+      - "local storage requirement"
+      - "data centre located in"
+      - "data center located in"
+      - "local copy shall be stored"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall be stored"]
+      advisory: ["should consider", "recommended", "encouraged", "may"]
+    few_shot_examples:
+      - text: "All personal data of data subjects shall be stored on servers physically located within the territory of the Republic."
+        finding: "YES"
+        reasoning: "Mandatory storage localization ('shall be stored on servers ... within the territory')."
+      - text: "Companies are encouraged to maintain a local copy of customer data."
+        finding: "NO"
+        reasoning: "Advisory phrasing ('encouraged'); no binding requirement to store data within the territory."
+
+  - id: "P6-I3"                          # 6.3
+    name: "Infrastructure requirements"
+    definition: >
+      Laws requiring the use of domestic infrastructure or domestic routing for
+      data, such as mandating that traffic pass through a national gateway or
+      national network infrastructure. Government data is not scored under this
+      indicator.
+    keywords:
+      - "domestic infrastructure"
+      - "national internet gateway"
+      - "routed through the national"
+      - "domestic routing requirement"
+      - "local network infrastructure"
+      - "national internet exchange"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall be routed"]
+      advisory: ["should consider", "recommended", "encouraged", "may"]
+    few_shot_examples:
+      - text: "All international data traffic must be routed through the national internet gateway operated by the State."
+        finding: "YES"
+        reasoning: "Mandatory domestic-routing requirement through state-controlled national infrastructure ('must be routed through the national ... gateway')."
+      - text: "Providers may use domestic infrastructure where commercially reasonable."
+        finding: "NO"
+        reasoning: "Permissive language ('may', 'where commercially reasonable'); no binding obligation to use domestic infrastructure or routing."
+
+  - id: "P6-I4"                          # 6.4
+    name: "Conditional flow regimes"
+    definition: >
+      Laws permitting cross-border transfer of data only under conditions, such
+      as an adequacy decision, comparable level of protection in the recipient
+      country, the data subject's explicit consent, or contractual safeguards
+      (standard contractual clauses / binding corporate rules). Government data
+      is not scored under this indicator.
+    keywords:
+      - "cross-border transfer"
+      - "transfer outside"
+      - "adequate level of protection"
+      - "comparable level of protection"
+      - "substantially similar protection"
+      - "standard contractual clauses"
+      - "binding corporate rules"
+      - "appropriate safeguards"
+      - "explicit consent to transfer"
+      - "transfer only where"
+      - "transfer only if"
+      - "transfer any personal data"
+      - "transfer of personal data"
+      - "shall not transfer"
+      - "must not transfer"
+      - "may transfer"
+      - "overseas recipient"
+      - "discloses personal information"
+    deontic_signals:
+      mandatory: ["shall", "must", "only where", "subject to", "provided that", "unless", "only if"]
+      advisory: ["should consider", "recommended", "encouraged"]
+    few_shot_examples:
+      - text: "Personal data may be transferred abroad only where the recipient country ensures an adequate level of protection or the data subject has given explicit consent."
+        finding: "YES"
+        reasoning: "Cross-border transfer is permitted only subject to conditions (adequacy or explicit consent), defining a conditional flow regime ('only where')."
+      - text: "The authority recommends that exporters assess the level of protection available in the destination country."
+        finding: "NO"
+        reasoning: "Advisory phrasing ('recommends'); no binding condition is imposed as a precondition for transfer."
+
+  - id: "P6-I5"                          # 6.5
+    name: "Not party to a binding cross-border data transfer agreement"
+    definition: >
+      Whether the economy is NOT a participant in a binding multilateral or
+      plurilateral agreement that facilitates cross-border data flows, such as
+      the APEC Cross-Border Privacy Rules (CBPR) system, an EU adequacy
+      decision, the Digital Economy Partnership Agreement (DEPA), or ASEAN
+      Model Contractual Clauses. A positive finding means the economy lacks
+      such participation. Government data is not scored under this indicator.
+    keywords:
+      - "cross-border privacy rules"
+      - "CBPR"
+      - "adequacy decision"
+      - "mutual recognition"
+      - "data transfer agreement"
+      - "Digital Economy Partnership Agreement"
+      - "DEPA"
+      - "ASEAN model contractual clauses"
+      - "binding corporate rules"
+      - "international data sharing"
+      - "data free flow with trust"
+    deontic_signals:
+      mandatory: ["shall", "must", "acceded to", "ratified", "party to"]
+      advisory: ["should consider", "recommended", "encouraged", "may"]
+    few_shot_examples:
+      - text: "The Republic has acceded to the APEC Cross-Border Privacy Rules system and shall ensure that certified organisations comply with its requirements."
+        finding: "NO"
+        reasoning: "The economy IS a party to a binding cross-border data transfer agreement (APEC CBPR); indicator 6.5 scores absence of such participation, so this is negative."
+      - text: "There is no legislation or executive instrument ratifying any multilateral data transfer framework."
+        finding: "YES"
+        reasoning: "No evidence of participation in a binding cross-border data transfer agreement; the economy is not party to CBPR, DEPA, or equivalent — indicator 6.5 is positive (absence detected)."

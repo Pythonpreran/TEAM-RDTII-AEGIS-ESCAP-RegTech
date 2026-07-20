@@ -1,0 +1,66 @@
+# RDTII 2.1 Pillar 12 — Online Sales and Transactions
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 12
+name: "Online Sales and Transactions"
+indicators:
+
+  - id: "P12-I1"
+    name: "Foreign equity limits in e-commerce sector"
+    definition: >
+      Whether foreign equity limits exist for e-commerce companies
+      operating in the country.
+    keywords:
+      - "foreign equity"
+      - "foreign ownership"
+      - "e-commerce"
+      - "electronic commerce"
+      - "online marketplace"
+    deontic_signals:
+      mandatory: ["shall not", "must not", "restricted", "limited to"]
+      advisory: ["may", "subject to"]
+    few_shot_examples:
+      - text: "Foreign shareholding in an e-commerce platform operator shall not exceed 49 percent."
+        finding: "YES"
+        reasoning: "A foreign equity limit exists for e-commerce ('shall not exceed 49 percent')."
+
+  - id: "P12-I3"
+    name: "Licensing scheme for e-commerce providers"
+    definition: >
+      Whether a licensing requirement exists for e-commerce providers
+      (B2B and B2C). Exception: licences pertaining to specific regulated
+      goods (pharmaceuticals, alcohol) are not scored.
+    keywords:
+      - "e-commerce licence"
+      - "electronic commerce"
+      - "online business"
+      - "electronic transaction"
+      - "online marketplace"
+      - "digital platform"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall register"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "Any person engaging in electronic commerce shall register with the Authority and obtain a licence before commencing operations."
+        finding: "YES"
+        reasoning: "A licensing requirement exists for e-commerce providers ('shall register... and obtain a licence')."
+
+  - id: "P12-I9"
+    name: "Electronic signature and authentication"
+    definition: >
+      Whether laws recognize electronic signatures and provide a
+      framework for electronic authentication and transactions.
+    keywords:
+      - "electronic signature"
+      - "digital signature"
+      - "electronic record"
+      - "electronic transaction"
+      - "electronic contract"
+      - "electronic authentication"
+    deontic_signals:
+      mandatory: ["shall", "must", "is valid", "shall not be denied", "recognized"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "An electronic signature shall not be denied legal effect solely on the ground that it is in electronic form."
+        finding: "YES"
+        reasoning: "Electronic signatures are legally recognized ('shall not be denied legal effect'), establishing an e-transaction framework."

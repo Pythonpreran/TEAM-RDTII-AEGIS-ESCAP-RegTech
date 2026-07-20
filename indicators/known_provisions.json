@@ -1,0 +1,540 @@
+{
+  "framework": "RDTII 2.1",
+  "round": 1,
+  "source": "ESCAP-RDTII-2.1_ Round 1 Database.xlsx (country sheets, Pillars 6 & 7)",
+  "description": "Catalogued provisions already in the ESCAP RDTII 2.1 Round 1 database for Singapore, Australia and Malaysia. A finding matching one of these (jurisdiction + law) is tagged KNOWN; anything beyond is tagged NEW.",
+  "provisions": [
+    {
+      "jurisdiction": "Australia",
+      "law": "My Health Records Act 2012",
+      "provision": "",
+      "indicator_id": "P6-I1",
+      "timeframe": "Since June 2012, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "My Health Records Act 2012",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since June 2012, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Privacy Act 1988",
+      "provision": "",
+      "indicator_id": "P6-I3",
+      "timeframe": "Since December 1988, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Privacy Act 1988",
+      "provision": "",
+      "indicator_id": "P6-I4",
+      "timeframe": "Since December 1988, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Privacy Act 1988",
+      "provision": "",
+      "indicator_id": "P7-I1",
+      "timeframe": "Since December 1988, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Security of Critical Infrastructure Act 2018",
+      "provision": "",
+      "indicator_id": "P7-I2",
+      "timeframe": "Since April 2018, last amended in October 2023; Since December 1988, last amended in October 2024; Since March 1995, last amended in October 2024; Since 2023"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Privacy Act 1988",
+      "provision": "",
+      "indicator_id": "P7-I2",
+      "timeframe": "Since April 2018, last amended in October 2023; Since December 1988, last amended in October 2024; Since March 1995, last amended in October 2024; Since 2023"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Criminal Code Act 1995",
+      "provision": "",
+      "indicator_id": "P7-I2",
+      "timeframe": "Since April 2018, last amended in October 2023; Since December 1988, last amended in October 2024; Since March 1995, last amended in October 2024; Since 2023"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "2023-2030 Australian Cyber Security Strategy",
+      "provision": "",
+      "indicator_id": "P7-I2",
+      "timeframe": "Since April 2018, last amended in October 2023; Since December 1988, last amended in October 2024; Since March 1995, last amended in October 2024; Since 2023"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Telecommunications (Interception and Access) Act 1979",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since October 1979, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Privacy Impact Assessment 2020",
+      "provision": "",
+      "indicator_id": "P7-I4",
+      "timeframe": "Since 2020"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Data Availability and Transparency Act 2022",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since March 2022, last amended October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Telecommunications (Interception and Access) Act 1979",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since October 1979, last amended in October 2024; Since December 2018, last amended in September 2021; Since July 2021; Since March 2021, last amended in October 2024; Since April 1997, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Telecommunications and Other Legislation Amendment (Assistance and Access) Act 2018",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since October 1979, last amended in October 2024; Since December 2018, last amended in September 2021; Since July 2021; Since March 2021, last amended in October 2024; Since April 1997, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Telecommunications Legislation Amendment (International Production Orders) Act 2021",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since October 1979, last amended in October 2024; Since December 2018, last amended in September 2021; Since July 2021; Since March 2021, last amended in October 2024; Since April 1997, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Telecommunications Regulations 2021",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since October 1979, last amended in October 2024; Since December 2018, last amended in September 2021; Since July 2021; Since March 2021, last amended in October 2024; Since April 1997, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Telecommunications Act 1997",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since October 1979, last amended in October 2024; Since December 2018, last amended in September 2021; Since July 2021; Since March 2021, last amended in October 2024; Since April 1997, last amended in October 2024"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Australian Security Intelligence Organisation Act 1979",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since October 1979, last amended in October 2024; Since September 2021; Since March 2022, last amended in October 2024;"
+    },
+    {
+      "jurisdiction": "Australia",
+      "law": "Surveillance Legislation Amendment (Identify and Disrupt) Act 2021",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since October 1979, last amended in October 2024; Since September 2021; Since March 2022, last amended in October 2024;"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P6-I1",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection (Amendment) Bill (Act A1727) 2024",
+      "provision": "",
+      "indicator_id": "P6-I1",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice For Banking Sector And Financial Institutions 2017",
+      "provision": "",
+      "indicator_id": "P6-I1",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection (Amendment) Bill (Act A1727) 2024",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice For Banking Sector And Financial Institutions 2017",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice for Licensees Under the Communications and Multimedia (Act 1998) of 2017",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since November 2013, last amended in 2024; Since November 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Services Tax Act (Act 807) 2018",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since January 2023"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Income Tax Act (Act 53) 1967",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since September 1967, last amended in December 2018"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P6-I3",
+      "timeframe": "Since November 2013, last amended in 2024; Since November 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice for Licensees Under the Communications and Multimedia (Act 1998) of 2017",
+      "provision": "",
+      "indicator_id": "P6-I3",
+      "timeframe": "Since November 2013, last amended in 2024; Since November 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P6-I4",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection (Amendment) Bill (Act A1727) 2024",
+      "provision": "",
+      "indicator_id": "P6-I4",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice For Banking Sector And Financial Institutions 2017",
+      "provision": "",
+      "indicator_id": "P6-I4",
+      "timeframe": "Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice for Licensees Under the Communications and Multimedia (Act 1998) of 2017",
+      "provision": "",
+      "indicator_id": "P6-I4",
+      "timeframe": "Since November 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P7-I1",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection (Amendment) Bill (Act A1727) 2024",
+      "provision": "",
+      "indicator_id": "P7-I1",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Computer Crimes Act (Act 563) 1997",
+      "provision": "",
+      "indicator_id": "P7-I2",
+      "timeframe": "Since June 1997, last amended in January 2006; Since June 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Cyber Security Act (Act 854) 2024",
+      "provision": "",
+      "indicator_id": "P7-I2",
+      "timeframe": "Since June 1997, last amended in January 2006; Since June 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since December 2015"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection (Amendment) Bill (Act A1727) 2024",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since December 2015"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Standard 2015",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024; Since December 2015"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice for Licensees Under the Communications and Multimedia (Act 1998) of 2017",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since November 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice For Banking Sector And Financial Institutions 2017",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Services Tax Act (Act 807) 2018",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since January 2023"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Income Tax Act (Act 53) 1967",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since September 1967, last amended in December 2018"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P7-I4",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection (Amendment) Bill (Act A1727) 2024",
+      "provision": "",
+      "indicator_id": "P7-I4",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Act (Act 709) 2010",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection (Amendment) Bill (Act A1727) 2024",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since November 2013, last amended in 2024; Since July 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice for Licensees Under the Communications and Multimedia (Act 1998) of 2017",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since November 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Personal Data Protection Code of Practice For Banking Sector And Financial Institutions 2017",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since January 2017"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Cyber Security Act (Act 854) 2024",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since June 2024"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Security Offences (Special Measures) Act (Act 747) 2012",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since June 2012, last amended in June 2015"
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law": "Criminal Procedure Code (Act 593) 2018",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since July 1936, last amended in March 2017"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection Act 2012",
+      "provision": "",
+      "indicator_id": "P6-I1",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection (Amendment) Act 2020",
+      "provision": "",
+      "indicator_id": "P6-I1",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Companies Act 1967",
+      "provision": "",
+      "indicator_id": "P6-I2",
+      "timeframe": "Since July 2014 last amended in 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection Act 2012",
+      "provision": "",
+      "indicator_id": "P6-I3",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection (Amendment) Act 2020",
+      "provision": "",
+      "indicator_id": "P6-I3",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection Act 2012",
+      "provision": "",
+      "indicator_id": "P6-I4",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection (Amendment) Act 2020",
+      "provision": "",
+      "indicator_id": "P6-I4",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection Act 2012",
+      "provision": "",
+      "indicator_id": "P7-I1",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection (Amendment) Act 2020",
+      "provision": "",
+      "indicator_id": "P7-I1",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Cybersecurity Act 2018",
+      "provision": "",
+      "indicator_id": "P7-I2",
+      "timeframe": "Since 2018"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection Act 2012",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection (Amendment) Act 2020",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since 2012 last amended on 1 February 2021; Since February 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Telecommunications Act 1999",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since December 1999 last amened in December 2021; Since April 1992; Last reviewed in September 2024"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Licence to Provide Facilities-based Operations Granted by the Info-Communications Media Development Authority to Singapore Telecommunications Limited under Section 5 of the Telecommunications Act (Chapter 323)",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since December 1999 last amened in December 2021; Since April 1992; Last reviewed in September 2024"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Specific Terms and Conditions for IP Telephony Services",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since December 1999 last amened in December 2021; Since April 1992; Last reviewed in September 2024"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Companies Act 1967",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since July 2014 last amended in 2021"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Income Tax Act 1947",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since 1948, last amended in October 2023"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Employment Act 1968",
+      "provision": "",
+      "indicator_id": "P7-I3",
+      "timeframe": "Since 1968, last amended in April 2019"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Personal Data Protection Act 2012",
+      "provision": "",
+      "indicator_id": "P7-I4",
+      "timeframe": "Since July 2012 last amended on 1 February 2021; November 2017 last amended September 2021; Since 28 March 2024"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Guide to Data Protection Impact Assessments",
+      "provision": "",
+      "indicator_id": "P7-I4",
+      "timeframe": "Since July 2012 last amended on 1 February 2021; November 2017 last amended September 2021; Since 28 March 2024"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Advisory Guidelines on The PDPA for Children's Personal Data in The Digital Environment",
+      "provision": "",
+      "indicator_id": "P7-I4",
+      "timeframe": "Since July 2012 last amended on 1 February 2021; November 2017 last amended September 2021; Since 28 March 2024"
+    },
+    {
+      "jurisdiction": "Singapore",
+      "law": "Criminal Procedure Code 2010",
+      "provision": "",
+      "indicator_id": "P7-I5",
+      "timeframe": "Since January 2011 last amended in2024"
+    }
+  ]
+}

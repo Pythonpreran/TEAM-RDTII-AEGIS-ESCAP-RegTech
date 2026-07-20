@@ -1,0 +1,71 @@
+# RDTII 2.1 Pillar 4 — Intellectual Property Rights
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 4
+name: "Intellectual Property Rights"
+indicators:
+
+  - id: "P4-I5"
+    name: "Lack of copyright framework and exceptions"
+    definition: >
+      Whether a copyright legal framework exists with appropriate
+      exceptions for digital use. A finding of YES indicates the lack.
+    keywords:
+      - "copyright"
+      - "copyright act"
+      - "exclusive right"
+      - "reproduction"
+      - "fair dealing"
+      - "fair use"
+      - "permitted use"
+      - "literary work"
+    deontic_signals:
+      mandatory: ["shall", "must", "is enacted", "subsists"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "Copyright subsists in every original literary, dramatic, musical and artistic work of which the author was a qualified person at the time the work was made."
+        finding: "NO"
+        reasoning: "A copyright framework exists ('copyright subsists in every original... work'), so the lack is absent."
+
+  - id: "P4-I6"
+    name: "Online copyright enforcement issues"
+    definition: >
+      Whether civil and administrative procedures exist for enforcement
+      of copyright online. A finding of YES indicates absence of such procedures.
+    keywords:
+      - "copyright infringement"
+      - "online infringement"
+      - "civil remedy"
+      - "injunction"
+      - "damages"
+      - "enforcement"
+      - "flagrant infringement"
+    deontic_signals:
+      mandatory: ["shall", "must", "may apply", "is entitled to"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "The owner of a copyright may apply to the court for an injunction and damages in respect of any infringement of the copyright."
+        finding: "NO"
+        reasoning: "Civil enforcement procedures exist for copyright ('may apply to the court for an injunction and damages'), so the lack is absent."
+
+  - id: "P4-I9"
+    name: "Mandatory disclosure of trade secrets / source code"
+    definition: >
+      Whether laws require mandatory disclosure of trade secrets such
+      as source code, algorithms, or encryption keys as a condition
+      of market access.
+    keywords:
+      - "source code"
+      - "algorithm"
+      - "trade secret"
+      - "encryption key"
+      - "disclosure requirement"
+      - "surrender"
+      - "deposit of source"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall disclose"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "An applicant for a licence shall deposit a copy of the source code of any software used in the system with the regulatory authority."
+        finding: "YES"
+        reasoning: "A mandatory disclosure of source code exists ('shall deposit a copy of the source code')."

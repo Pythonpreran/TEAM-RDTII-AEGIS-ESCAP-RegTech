@@ -1,0 +1,106 @@
+# RDTII 2.1 Pillar 2 — Public Procurement
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 2
+name: "Public Procurement"
+indicators:
+
+  - id: "P2-I1"
+    name: "Foreign exclusions from public procurement"
+    definition: >
+      Foreign exclusions from public procurement related to ICT goods
+      and digital services. Scored: (1) any measure excludes foreign firms
+      under any circumstances, or more than one measure under category 2;
+      (0.5) any measure that applies to both foreign and domestic firms
+      but disadvantages foreign firms (e.g. local content, technology
+      transfer); (0) no measure.
+    keywords:
+      - "public procurement"
+      - "government procurement"
+      - "government tender"
+      - "procurement policy"
+      - "procurement preference"
+      - "domestic preference"
+      - "local preference"
+      - "excluded from tender"
+      - "foreign bidder"
+      - "foreign supplier"
+      - "local supplier"
+      - "bumiputera"
+      - "reserved for local"
+      - "national supplier"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall not", "prohibited"]
+      advisory: ["may", "encouraged", "preferred"]
+    few_shot_examples:
+      - text: "Government agencies shall give preference to locally manufactured ICT products and shall not award contracts for digital services to foreign firms where a comparable domestic alternative exists."
+        finding: "YES"
+        reasoning: "Foreign firms are excluded from procurement when domestic alternatives exist ('shall not award contracts... to foreign firms')."
+      - text: "All procurement of goods and services by government shall follow open and competitive bidding procedures without discrimination based on nationality."
+        finding: "NO"
+        reasoning: "No discrimination against foreign bidders; open competitive bidding without nationality restriction."
+
+  - id: "P2-I2"
+    name: "Requirements on source codes, encryption and trade secrets in procurement"
+    definition: >
+      Specific requirements to surrender patents, source codes, or trade
+      secrets as a condition for participating in public procurement tenders,
+      or requirements to use specific encryption to win tenders.
+    keywords:
+      - "source code"
+      - "source codes"
+      - "encryption"
+      - "trade secret"
+      - "trade secrets"
+      - "surrender"
+      - "disclose"
+      - "disclosure"
+      - "tender condition"
+      - "procurement requirement"
+      - "escrow"
+      - "deposit of source"
+      - "algorithm"
+      - "cryptographic"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall disclose", "shall surrender"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "Bidders for government ICT contracts shall deposit a copy of the source code in escrow with the procurement authority as a condition of participation."
+        finding: "YES"
+        reasoning: "Source code surrender is required as a condition of participating in public procurement ('shall deposit... source code... as a condition')."
+      - text: "Vendors are not required to disclose proprietary information or source code as part of the tender evaluation process."
+        finding: "NO"
+        reasoning: "Explicitly states no source code disclosure is required for tenders."
+
+  - id: "P2-I3"
+    name: "Limitations in procurement bidding"
+    definition: >
+      Measures that directly discriminate against foreign bidders, or
+      measures that apply to all bidders but impose requirements such as
+      local content, technology transfer, or local partnership that
+      disadvantage foreign participants.
+    keywords:
+      - "local content"
+      - "local content requirement"
+      - "technology transfer"
+      - "local partnership"
+      - "joint venture"
+      - "domestic partner"
+      - "bidding requirement"
+      - "bidder qualification"
+      - "pre-qualification"
+      - "foreign bidder"
+      - "procurement limitation"
+      - "offset"
+      - "offset obligation"
+      - "countertrade"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall include", "must demonstrate"]
+      advisory: ["may", "encouraged", "recommended"]
+    few_shot_examples:
+      - text: "Foreign bidders for government ICT contracts must demonstrate that at least 40 percent of the value of goods and services will be sourced locally."
+        finding: "YES"
+        reasoning: "A local content requirement is imposed on bidders as a condition for procurement ('must demonstrate... 40 percent... sourced locally')."
+      - text: "There are no local content or technology transfer requirements for participation in government tenders."
+        finding: "NO"
+        reasoning: "No local content or technology transfer barriers in procurement bidding."

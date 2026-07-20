@@ -1,0 +1,155 @@
+# RDTII 2.1 Pillar 3 — Foreign Direct Investment
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 3
+name: "Foreign Direct Investment"
+indicators:
+
+  - id: "P3-I1"
+    name: "Foreign equity limits in digital trade sectors"
+    definition: >
+      Foreign equity limits in sectors relevant to digital trade (excluding
+      the telecom sector, which is covered under Pillar 5). Includes caps on
+      foreign ownership of firms in ICT, e-commerce, media, cloud, fintech,
+      and digital services. Scored: ban (0%) in at least one sector OR minority
+      stake only in more than one sector = 1; minority stake (1-50%) in one
+      sector = 0.75; controlling stake (51-99%) allowed or restrictions only
+      in SOEs = 0.5; full ownership (100%) allowed = 0.
+    keywords:
+      - "foreign equity"
+      - "foreign ownership"
+      - "foreign shareholding"
+      - "equity limit"
+      - "equity cap"
+      - "ownership restriction"
+      - "foreign interest"
+      - "foreign participation"
+      - "foreign investment"
+      - "majority ownership"
+      - "minority stake"
+      - "controlling interest"
+      - "maximum foreign"
+    deontic_signals:
+      mandatory: ["shall not exceed", "must not exceed", "limited to", "restricted to", "prohibited"]
+      advisory: ["may", "subject to approval"]
+    few_shot_examples:
+      - text: "Foreign persons shall not hold more than 49 percent of the equity in any company providing digital financial services."
+        finding: "YES"
+        reasoning: "A foreign equity limit is imposed on a digital trade sector ('shall not hold more than 49 percent')."
+      - text: "There are no restrictions on foreign ownership in the information technology services sector."
+        finding: "NO"
+        reasoning: "No foreign equity limits exist in the IT sector."
+
+  - id: "P3-I2"
+    name: "Joint venture requirements"
+    definition: >
+      Requirements for foreign investors to form joint ventures with local
+      partners as a condition for market access in sectors relevant to
+      digital trade.
+    keywords:
+      - "joint venture"
+      - "local partner"
+      - "local participation"
+      - "domestic partner"
+      - "partnership requirement"
+      - "joint ownership"
+      - "local equity"
+      - "mandatory partnership"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall form", "shall enter into"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "A foreign investor wishing to provide cloud computing services shall enter into a joint venture with a locally incorporated company holding not less than 30 percent of the equity."
+        finding: "YES"
+        reasoning: "A joint venture requirement is imposed on foreign investors in a digital trade sector ('shall enter into a joint venture')."
+      - text: "Foreign investors may establish wholly-owned subsidiaries in the data centre sector without local partnership requirements."
+        finding: "NO"
+        reasoning: "No joint venture requirement; wholly-owned foreign subsidiaries are permitted."
+
+  - id: "P3-I3"
+    name: "Nationality or residency requirements for directors or managers"
+    definition: >
+      Requirements for board members or managers of companies in digital
+      trade sectors to be nationals or residents of the host country.
+    keywords:
+      - "nationality requirement"
+      - "residency requirement"
+      - "resident director"
+      - "local director"
+      - "national director"
+      - "board of directors"
+      - "ordinarily resident"
+      - "citizen director"
+      - "manager"
+      - "appointed locally"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall be", "shall have"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "Every company incorporated under this Act shall have at least one director who is ordinarily resident in the country."
+        finding: "YES"
+        reasoning: "A residency requirement for directors is imposed ('shall have at least one director who is ordinarily resident')."
+      - text: "There are no nationality or residency requirements for officers or directors of ICT companies."
+        finding: "NO"
+        reasoning: "No nationality or residency requirement for directors."
+
+  - id: "P3-I4"
+    name: "Screening of investment and acquisitions"
+    definition: >
+      Investment screening mechanisms for foreign investments or acquisitions
+      in sectors relevant to digital trade. Does not include anti-trust
+      M&A reviews. Scored: blocking case = 1; two or more mechanisms = 0.75;
+      one mechanism = 0.5; no screening = 0.
+    keywords:
+      - "investment screening"
+      - "foreign investment review"
+      - "acquisition screening"
+      - "national interest"
+      - "national security"
+      - "critical infrastructure"
+      - "foreign acquisition"
+      - "approval required"
+      - "notification requirement"
+      - "review board"
+      - "FIRB"
+      - "foreign investment"
+      - "sensitive sector"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall notify", "shall obtain approval"]
+      advisory: ["may", "subject to review"]
+    few_shot_examples:
+      - text: "Any foreign person proposing to acquire a substantial interest in a critical infrastructure entity shall notify the Review Board and obtain approval before completing the transaction."
+        finding: "YES"
+        reasoning: "An investment screening mechanism is imposed ('shall notify... and obtain approval before completing')."
+      - text: "Foreign investments below the monetary threshold do not require review or notification."
+        finding: "NO"
+        reasoning: "Investments below threshold are exempt from screening."
+
+  - id: "P3-I5"
+    name: "Commercial presence requirements for cross-border services"
+    definition: >
+      Requirements for foreign firms to establish a commercial presence
+      (physical office, local incorporation, registered agent) in the
+      host country in order to offer cross-border digital services.
+    keywords:
+      - "commercial presence"
+      - "local presence"
+      - "local office"
+      - "local incorporation"
+      - "registered office"
+      - "physical presence"
+      - "establishment requirement"
+      - "local representative"
+      - "registered agent"
+      - "branch office"
+      - "incorporated in"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall establish", "shall maintain"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "Any foreign entity offering digital payment services to persons in this jurisdiction shall maintain a registered office and a locally appointed representative."
+        finding: "YES"
+        reasoning: "A commercial presence requirement is imposed ('shall maintain a registered office and... representative')."
+      - text: "Cross-border digital services may be offered without the need to establish a local presence."
+        finding: "NO"
+        reasoning: "No commercial presence required for cross-border digital services."

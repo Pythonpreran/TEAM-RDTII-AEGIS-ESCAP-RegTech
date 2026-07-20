@@ -1,0 +1,95 @@
+# RDTII 2.1 Pillar 8 — Internet Intermediary Liability
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 8
+name: "Internet Intermediary Liability"
+indicators:
+
+  - id: "P8-I1"
+    name: "Lack of safe harbour for copyright infringements"
+    definition: >
+      Whether a safe harbour (limitation of liability) framework exists
+      for internet intermediaries regarding copyright infringements. A
+      finding of YES indicates the lack — no safe harbour.
+    keywords:
+      - "safe harbour"
+      - "safe harbor"
+      - "limitation of liability"
+      - "intermediary liability"
+      - "network service provider"
+      - "copyright infringement"
+      - "notice and takedown"
+    deontic_signals:
+      mandatory: ["shall", "must", "shall not be liable", "is not liable"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "A network service provider shall not be liable for copyright infringement if it complies with the prescribed conditions for the notice and takedown procedure."
+        finding: "NO"
+        reasoning: "A safe harbour exists ('shall not be liable... if it complies with... notice and takedown'), so the lack is absent."
+
+  - id: "P8-I2"
+    name: "Lack of safe harbour for other illegal activities"
+    definition: >
+      Whether a safe harbour framework exists for internet intermediaries
+      regarding illegal content other than copyright (e.g. defamation,
+      illegal material). A finding of YES indicates the lack.
+    keywords:
+      - "safe harbour"
+      - "safe harbor"
+      - "intermediary"
+      - "service provider"
+      - "immunity"
+      - "not liable"
+      - "illegal content"
+      - "online falsehood"
+    deontic_signals:
+      mandatory: ["shall", "must", "shall not be liable", "is not liable"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "An internet intermediary is not liable for third-party content if it acts expeditiously to remove or disable access upon receiving notice."
+        finding: "NO"
+        reasoning: "A safe harbour for non-copyright illegal content exists ('not liable... if it acts expeditiously to remove')."
+
+  - id: "P8-I3"
+    name: "User identity requirements"
+    definition: >
+      Whether users are required to provide identity verification to
+      connect to the Internet or access online services (e.g. prepaid
+      SIM card registration with national ID).
+    keywords:
+      - "identity verification"
+      - "user registration"
+      - "prepaid"
+      - "SIM card registration"
+      - "subscriber registration"
+      - "identity check"
+      - "real name"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall verify"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "A service provider shall verify the identity of any subscriber before activating a prepaid mobile service by requiring a national identity document."
+        finding: "YES"
+        reasoning: "A user identity requirement exists for accessing mobile services ('shall verify the identity... before activating')."
+
+  - id: "P8-I4"
+    name: "Monitoring requirements"
+    definition: >
+      Whether internet intermediaries or service providers are required
+      to monitor users' activities or proactively remove/block content.
+    keywords:
+      - "monitoring"
+      - "monitor"
+      - "surveillance"
+      - "proactive removal"
+      - "content moderation"
+      - "duty to remove"
+      - "online safety"
+      - "online harms"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "duty to"]
+      advisory: ["may", "encouraged", "should"]
+    few_shot_examples:
+      - text: "Online communication services designated under this Act shall take proactive measures to prevent the appearance of harmful content on their platforms."
+        finding: "YES"
+        reasoning: "A monitoring/proactive removal requirement exists ('shall take proactive measures to prevent... harmful content')."

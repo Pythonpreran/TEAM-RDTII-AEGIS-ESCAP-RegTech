@@ -1,0 +1,1 @@
+No submission output is present. Prior rows were removed because they were derived from Malaysia PDPA. Regenerate only from Singapore-matched official source documents and after human legal review/signoff.

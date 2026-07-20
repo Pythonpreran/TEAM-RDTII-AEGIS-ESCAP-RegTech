@@ -1,0 +1,15 @@
+{
+  "provisions": [
+    {
+      "jurisdiction": "Singapore",
+      "law_name": "Personal Data Protection Act 2010",
+      "article_section": ""
+    },
+    {
+      "jurisdiction": "Malaysia",
+      "law_name": "Personal Data Protection Act 2010",
+      "law_number": "Act 709",
+      "article_section": "Section 129"
+    }
+  ]
+}

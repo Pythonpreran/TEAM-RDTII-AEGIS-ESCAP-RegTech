@@ -1,0 +1,39 @@
+# Build context exclusions for the aegis-app / aegis-init image.
+# Keep the context small and free of secrets and local artifacts.
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Secrets / local config
+.env
+
+# Frontend (built in its own image)
+frontend/
+node_modules/
+
+# VCS / editors / OS
+.git/
+.gitignore
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Repo assets not needed at runtime
+slides/
+resumes/
+teammates images/
+submittedideafiles/
+*.md
+!README.md

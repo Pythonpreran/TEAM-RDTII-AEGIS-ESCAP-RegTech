@@ -1,0 +1,1 @@
+No submission output is present. Prior deterministic rows were removed because they included broad-keyword false positives and synthetic CLI signoff. Regenerate under the hardened rules, then complete row-by-row human legal review/signoff.

@@ -1,0 +1,105 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "rdtii-aegis"
+version = "0.1.0"
+description = "RDTII-AEGIS: Autonomous Evidence Graph Intelligence System for mapping digital trade regulations to the UN RDTII framework."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "RDTII-AEGIS Contributors" }]
+keywords = ["rdtii", "regtech", "legal-ai", "evidence-graph", "langgraph", "un-escap"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    # --- API & orchestration ---
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.30",
+    "langgraph>=0.2",
+    "langchain-core>=0.3",
+    # --- data models / validation ---
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    # --- LLM backbone (self-hosted via Ollama) ---
+    "ollama>=0.3",
+    # --- discovery / crawling ---
+    "playwright>=1.45",
+    "scrapy>=2.11",
+    "httpx>=0.27",
+    # --- extraction ---
+    "docling>=1.0",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.2",
+    # --- embeddings / vector / graph / relational stores ---
+    "qdrant-client>=1.10",
+    "neo4j>=5.22",
+    "psycopg[binary]>=3.2",
+    "sqlalchemy>=2.0",
+    "pgvector>=0.3",
+    # --- NLP / cross-reference ---
+    "spacy>=3.7",
+    # --- text utilities ---
+    "rapidfuzz>=3.9",
+    "PyYAML>=6.0",
+    # --- export ---
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "jinja2>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "hypothesis>=6.103",
+    "ruff>=0.5",
+    "mypy>=1.10",
+    "httpx>=0.27",
+]
+
+[project.urls]
+Homepage = "https://github.com/rdtii-aegis/rdtii-aegis"
+Repository = "https://github.com/rdtii-aegis/rdtii-aegis"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/aegis"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+asyncio_mode = "auto"
+addopts = "-ra"
+markers = [
+    "property: property-based tests (Hypothesis)",
+    "integration: tests that exercise external dependencies",
+    "smoke: deployment/configuration smoke tests",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "C4", "SIM"]
+ignore = ["E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["aegis"]
+
+[tool.mypy]
+python_version = "3.11"
+packages = ["aegis"]
+mypy_path = "src"
+plugins = ["pydantic.mypy"]
+warn_unused_ignores = true
+warn_redundant_casts = true

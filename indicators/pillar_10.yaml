@@ -1,0 +1,131 @@
+# RDTII 2.1 Pillar 10 — Non-technical Non-Tariff Measures (NTMs)
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 10
+name: "Non-technical Non-Tariff Measures"
+indicators:
+
+  - id: "P10-I1"
+    name: "Import bans on ICT goods and online services"
+    definition: >
+      Import bans applied to ICT goods and online services, including
+      network equipment, servers, handsets, applications, and data processing
+      services. Scored: ban on more than one ICT product/service = 1;
+      ban on one specific product/service = 0.5; no measure = 0.
+    keywords:
+      - "import ban"
+      - "import prohibition"
+      - "prohibited import"
+      - "banned"
+      - "restricted import"
+      - "shall not import"
+      - "importation of"
+      - "ICT goods"
+      - "network equipment"
+      - "handset"
+      - "telecommunications equipment"
+      - "prohibited goods"
+      - "controlled goods"
+    deontic_signals:
+      mandatory: ["shall not", "must not", "prohibited", "banned", "shall not import"]
+      advisory: ["may", "subject to"]
+    few_shot_examples:
+      - text: "The importation of telecommunications encryption equipment not certified under this Act is prohibited."
+        finding: "YES"
+        reasoning: "An import ban is applied to specific ICT goods ('importation... is prohibited')."
+      - text: "All ICT goods may be freely imported without restriction provided they comply with applicable safety standards."
+        finding: "NO"
+        reasoning: "No import ban; ICT goods may be freely imported with only safety compliance required."
+
+  - id: "P10-I2"
+    name: "Other import restrictions on ICT goods and online services"
+    definition: >
+      Import restrictions short of a ban that add regulatory compliance
+      costs to trade in ICT goods and online services, including quotas,
+      licensing, pre-shipment inspection, and certification requirements.
+      Scored: restrictions that potentially block trade (quotas) OR two or
+      more lesser measures = 1; one measure adding compliance costs = 0.5;
+      no measure = 0.
+    keywords:
+      - "import restriction"
+      - "import licence"
+      - "import license"
+      - "import permit"
+      - "import quota"
+      - "pre-shipment inspection"
+      - "import certification"
+      - "type approval"
+      - "conformity assessment"
+      - "import clearance"
+      - "import declaration"
+      - "approval before import"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall obtain", "must have"]
+      advisory: ["may", "subject to"]
+    few_shot_examples:
+      - text: "Any person importing telecommunications equipment shall obtain a type-approval certificate from the Authority prior to clearance."
+        finding: "YES"
+        reasoning: "An import restriction requiring type-approval certification is imposed ('shall obtain a type-approval certificate... prior to clearance')."
+      - text: "No import licence or permit is required for standard ICT equipment."
+        finding: "NO"
+        reasoning: "No import licence or other restriction on standard ICT equipment."
+
+  - id: "P10-I3"
+    name: "Local content requirements"
+    definition: >
+      Requirements that a proportion of value, components, or services in
+      ICT products or digital services must be sourced locally. Scored:
+      at least one LCR at sectoral or horizontal level OR two product-level
+      LCRs = 1; one LCR at product level = 0.5; no LCR = 0.
+    keywords:
+      - "local content"
+      - "local content requirement"
+      - "domestic content"
+      - "locally manufactured"
+      - "locally produced"
+      - "local value"
+      - "local sourcing"
+      - "indigenous content"
+      - "domestic value added"
+      - "made in"
+      - "assembled locally"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall contain", "must include"]
+      advisory: ["may", "encouraged", "incentivized"]
+    few_shot_examples:
+      - text: "All network infrastructure equipment deployed by licensed operators shall contain not less than 30 percent local content by value."
+        finding: "YES"
+        reasoning: "A local content requirement is imposed on ICT equipment ('shall contain not less than 30 percent local content')."
+      - text: "There are no local content requirements for the procurement or deployment of digital infrastructure."
+        finding: "NO"
+        reasoning: "No local content requirements exist for digital infrastructure."
+
+  - id: "P10-I4"
+    name: "Export restrictions on ICT goods and online services"
+    definition: >
+      Restrictions on the export of ICT goods or online services, including
+      bans, licensing requirements, or controls on technology transfer
+      and cryptographic products.
+    keywords:
+      - "export restriction"
+      - "export control"
+      - "export ban"
+      - "export licence"
+      - "export license"
+      - "export prohibition"
+      - "technology transfer"
+      - "strategic goods"
+      - "dual-use"
+      - "controlled technology"
+      - "export of"
+      - "cryptographic export"
+    deontic_signals:
+      mandatory: ["shall not", "must not", "prohibited", "shall not export", "shall obtain"]
+      advisory: ["may", "subject to"]
+    few_shot_examples:
+      - text: "The export of cryptographic products and associated technology shall require a licence issued by the Minister."
+        finding: "YES"
+        reasoning: "An export restriction requiring licensing is imposed on cryptographic technology ('shall require a licence')."
+      - text: "There are no export controls on general-purpose ICT equipment or software."
+        finding: "NO"
+        reasoning: "No export restrictions on general ICT goods."

@@ -1,0 +1,70 @@
+# RDTII 2.1 Pillar 9 — Content Access
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 9
+name: "Content Access"
+indicators:
+
+  - id: "P9-I1"
+    name: "Blocking or filtering commercial web content"
+    definition: >
+      Whether laws or measures exist that block or filter commercial web
+      content. Exception: political content blocking is not scored.
+    keywords:
+      - "blocking"
+      - "filtering"
+      - "block access"
+      - "restrict access"
+      - "removal of content"
+      - "disable access"
+      - "take down"
+      - "takedown"
+      - "online falsehood"
+    deontic_signals:
+      mandatory: ["shall", "must", "directed to", "required to", "order"]
+      advisory: ["may", "encouraged"]
+    few_shot_examples:
+      - text: "The Authority may issue a direction to an internet access service provider to disable access to online content that is prohibited under this Act."
+        finding: "YES"
+        reasoning: "A content blocking/filtering measure exists ('direction to... disable access to online content')."
+
+  - id: "P9-I3"
+    name: "Online advertising requirements"
+    definition: >
+      Whether restrictions exist on online advertising. Exception:
+      requirements that apply to advertising in general are not scored.
+    keywords:
+      - "online advertising"
+      - "digital advertising"
+      - "internet advertising"
+      - "advertising standard"
+      - "advertising code"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "prohibited"]
+      advisory: ["may", "encouraged", "recommended"]
+    few_shot_examples:
+      - text: "All digital advertising on social media platforms must comply with the Code of Advertising Practice and clearly identify sponsored content."
+        finding: "YES"
+        reasoning: "A restriction on online advertising exists ('must comply with... advertising practice')."
+
+  - id: "P9-I4"
+    name: "Licensing requirements for online content providers"
+    definition: >
+      Whether licensing requirements exist for online content providers,
+      social media platforms, or streaming services.
+    keywords:
+      - "class licence"
+      - "content licence"
+      - "broadcasting licence"
+      - "online content"
+      - "internet content provider"
+      - "streaming"
+      - "over-the-top"
+      - "OTT"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall not provide without"]
+      advisory: ["may", "exempt"]
+    few_shot_examples:
+      - text: "Any person providing an internet content service accessible from Singapore must be licensed under the class licence scheme for broadcasting."
+        finding: "YES"
+        reasoning: "A licensing requirement exists for online content providers ('must be licensed under the class licence scheme')."

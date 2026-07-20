@@ -1,0 +1,90 @@
+# RDTII 2.1 Pillar 5 — Telecom Regulations & Competition
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 5
+name: "Telecom Regulations & Competition"
+indicators:
+
+  - id: "P5-I1"
+    name: "Lack of passive infrastructure sharing"
+    definition: >
+      Whether an obligation exists for passive infrastructure sharing
+      (ducts, poles, towers) among telecom operators. A finding of YES
+      indicates the lack — no sharing obligation.
+    keywords:
+      - "infrastructure sharing"
+      - "passive infrastructure"
+      - "sharing of facilities"
+      - "co-location"
+      - "duct sharing"
+      - "tower sharing"
+      - "access to facilities"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "obligation"]
+      advisory: ["may", "encouraged", "recommended"]
+    few_shot_examples:
+      - text: "Licensed operators shall provide co-location and sharing of passive infrastructure including ducts and towers on reasonable terms."
+        finding: "NO"
+        reasoning: "An obligation for passive infrastructure sharing exists ('shall provide co-location and sharing'), so the lack is absent."
+
+  - id: "P5-I2"
+    name: "Foreign equity limits in telecom sector"
+    definition: >
+      Foreign equity restrictions in the telecommunications sector,
+      including caps on foreign ownership of telecom operators.
+    keywords:
+      - "foreign equity"
+      - "foreign ownership"
+      - "foreign shareholding"
+      - "equity limit"
+      - "ownership restriction"
+      - "foreign interest"
+    deontic_signals:
+      mandatory: ["shall not", "must not", "prohibited", "restricted to", "limited to"]
+      advisory: ["may", "subject to approval"]
+    few_shot_examples:
+      - text: "Foreign ownership of a telecom licensee shall not exceed 49 percent of voting shares."
+        finding: "YES"
+        reasoning: "A foreign equity limit is imposed on telecom operators ('shall not exceed 49 percent')."
+
+  - id: "P5-I5"
+    name: "Licensing requirements in telecom sector"
+    definition: >
+      Whether strict licensing schemes exist for telecom operators
+      that may discriminate or create barriers to entry.
+    keywords:
+      - "licence"
+      - "license"
+      - "licensing"
+      - "licensed operator"
+      - "licensee"
+      - "licence condition"
+      - "granted a licence"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall not operate without"]
+      advisory: ["may apply", "encouraged"]
+    few_shot_examples:
+      - text: "No person shall operate a telecommunication system unless granted a licence by the Authority."
+        finding: "YES"
+        reasoning: "A licensing requirement is imposed for telecom operations ('shall not operate... unless granted a licence')."
+
+  - id: "P5-I7"
+    name: "Lack of independent telecom authority"
+    definition: >
+      Whether an independent telecommunications regulatory authority
+      exists, separate from the government ministry. A finding of YES
+      indicates the lack — no independent authority.
+    keywords:
+      - "independent authority"
+      - "regulatory authority"
+      - "commission"
+      - "telecommunications authority"
+      - "media authority"
+      - "communications authority"
+    deontic_signals:
+      mandatory: ["shall", "established by", "is enacted", "constituted"]
+      advisory: ["may", "recommended"]
+    few_shot_examples:
+      - text: "There is hereby established a Communications and Multimedia Commission which shall be a body corporate."
+        finding: "NO"
+        reasoning: "An independent telecom authority is established ('hereby established... Commission... body corporate'), so the lack is absent."

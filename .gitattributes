@@ -1,0 +1,4 @@
+# Keep shell scripts LF so they run inside the Linux containers regardless of
+# the host OS the repo is checked out on.
+*.sh text eol=lf
+deploy/init/entrypoint.sh text eol=lf

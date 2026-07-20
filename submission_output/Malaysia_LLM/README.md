@@ -1,0 +1,1 @@
+No submission output is present. The prior LLM showcase carried synthetic signoff and has not received current row-by-row legal review. Regenerate only as a clearly labelled review candidate; do not submit without real reviewer approval.

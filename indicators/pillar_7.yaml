@@ -1,0 +1,177 @@
+# RDTII 2.1 Pillar 7 — Domestic Data Protection & Privacy (mandatory pillar)
+# Source: ESCAP Regulatory Data and Trade Integration Index (RDTII) 2.1, Round 1
+# Database. Consumed by the framework-agnostic Indicator Engine
+# (src/aegis/indicators). See indicators/README.md for the schema. A missing
+# required field is rejected with MissingFieldError naming the field (R9.6).
+#
+# Indicator id convention: P7-I# (7.1 -> P7-I1 ... 7.5 -> P7-I5).
+# Scoring exception (where noted): government data is not scored.
+framework: "RDTII 2.1"                       # required
+pillar: 7                                     # required
+name: "Domestic Data Protection & Privacy"    # required
+indicators:                                   # required, non-empty
+
+  - id: "P7-I1"                               # 7.1
+    name: "Lack of comprehensive legal framework for data protection"
+    definition: >
+      Whether a comprehensive (horizontal) data protection legal framework
+      exists, as opposed to only sectoral data protection rules or no framework
+      at all. A finding of YES indicates the lack is present — i.e. there is no
+      comprehensive horizontal law (only sectoral provisions or none). This is a
+      negative-evidence indicator: absence of a general personal data protection
+      act is the evidence sought.
+    keywords:
+      - "personal data"
+      - "personal data protection"
+      - "data protection"
+      - "protection of personal data"
+      - "data user"
+      - "data subject"
+      - "data controller"
+      - "processing of personal data"
+      - "comprehensive data protection"
+      - "personal data protection act"
+      - "sectoral data protection"
+    deontic_signals:
+      mandatory: ["shall", "must", "is enacted", "in force"]
+      advisory: ["should consider", "recommended", "encouraged", "draft", "proposed"]
+    few_shot_examples:
+      - text: "There is no general personal data protection act in force; only sector-specific confidentiality rules in the banking and telecommunications laws address personal data."
+        finding: "YES"
+        reasoning: "Negative evidence: the lack of a comprehensive horizontal framework is established — protection is sectoral only and no general act is in force."
+      - text: "The Personal Data Protection Act 2021 applies to all data controllers and processors across every sector of the economy and shall govern the processing of personal data nationwide."
+        finding: "NO"
+        reasoning: "A comprehensive, horizontal data protection law is in force ('applies to all ... across every sector'), so the lack is absent."
+
+  - id: "P7-I2"                               # 7.2
+    name: "Lack of dedicated legal framework for cybersecurity"
+    definition: >
+      Whether a dedicated horizontal cybersecurity legal framework exists, as
+      opposed to only sectoral or non-dedicated provisions, or none at all. A
+      finding of YES indicates the lack is present — there is no dedicated
+      horizontal cybersecurity law.
+    keywords:
+      - "cybersecurity"
+      - "cyber security"
+      - "cybersecurity act"
+      - "computer crime"
+      - "computer offence"
+      - "unauthorised access"
+      - "unauthorized access"
+      - "information security"
+      - "network security"
+      - "critical information infrastructure"
+      - "security of computer"
+      - "critical infrastructure"
+      - "cyber security incident"
+      - "security obligation"
+      - "cyber threat"
+    deontic_signals:
+      mandatory: ["shall", "must", "is enacted", "in force"]
+      advisory: ["should consider", "recommended", "encouraged", "draft", "proposed"]
+    few_shot_examples:
+      - text: "No dedicated cybersecurity law has been enacted; cyber-related obligations appear only as scattered provisions within the telecommunications and electronic transactions statutes."
+        finding: "YES"
+        reasoning: "Negative evidence: the lack of a dedicated horizontal cybersecurity framework is established — provisions are non-dedicated and scattered."
+      - text: "The Cybersecurity Act shall establish a national authority and impose security obligations on all critical information infrastructure operators across sectors."
+        finding: "NO"
+        reasoning: "A dedicated, horizontal cybersecurity law is in force applying across sectors, so the lack is absent."
+
+  - id: "P7-I3"                               # 7.3
+    name: "Minimum period of data retention requirements"
+    definition: >
+      Laws mandating that data be retained for at least a minimum period of
+      time (a floor on retention duration). Government data is not scored under
+      this indicator.
+    keywords:
+      - "retained for a period of"
+      - "retain for at least"
+      - "retain for not less than"
+      - "minimum retention period"
+      - "kept for at least"
+      - "preserve for a period of"
+      - "retained for a period"
+      - "retain the data"
+      - "retain records"
+      - "stored for a period"
+      - "kept for a period"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "not less than", "at least"]
+      advisory: ["should consider", "recommended", "encouraged", "may"]
+    few_shot_examples:
+      - text: "Service providers shall retain subscriber and traffic data for a period of not less than two years from the date of the transaction."
+        finding: "YES"
+        reasoning: "Mandatory minimum retention floor ('shall retain ... not less than two years')."
+      - text: "Providers may delete logs once they are no longer needed for business purposes."
+        finding: "NO"
+        reasoning: "Permissive deletion language; no mandated minimum retention period is imposed."
+
+  - id: "P7-I4"                               # 7.4
+    name: "Data Protection Impact Assessment (DPIA) or Data Protection Officer (DPO) requirements"
+    definition: >
+      Laws requiring controllers or processors to carry out a Data Protection
+      Impact Assessment (DPIA) for high-risk processing and/or to designate a
+      Data Protection Officer (DPO).
+    keywords:
+      - "data protection impact assessment"
+      - "impact assessment"
+      - "data protection officer"
+      - "designate a data protection officer"
+      - "appoint a data protection officer"
+      - "high-risk processing"
+      - "high risk"
+      - "prior consultation"
+      - "compliance officer"
+      - "privacy impact"
+      - "designate at least one individual"
+      - "designate one or more individuals"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall designate", "shall carry out"]
+      advisory: ["should consider", "recommended", "encouraged", "may", "where appropriate"]
+    few_shot_examples:
+      - text: "Where processing is likely to result in a high risk to data subjects, the controller shall carry out a data protection impact assessment and must designate a data protection officer."
+        finding: "YES"
+        reasoning: "Mandatory DPIA and DPO obligations ('shall carry out ... impact assessment', 'must designate a data protection officer')."
+      - text: "Controllers may appoint a data protection officer and are encouraged to assess privacy risks before launching new services."
+        finding: "NO"
+        reasoning: "Advisory and permissive phrasing ('may appoint', 'encouraged'); neither the DPIA nor the DPO is mandated."
+
+  - id: "P7-I5"                               # 7.5
+    name: "Requirements to allow government access to personal data"
+    definition: >
+      Laws allowing government or law-enforcement access to personal data,
+      including provisions permitting access without a court order, mandatory
+      disclosure on request, or lawful interception of communications.
+    keywords:
+      - "lawful interception"
+      - "interception warrant"
+      - "government access to personal data"
+      - "law enforcement access"
+      - "authorised officer may require"
+      - "authorized officer may require"
+      - "competent authority may require disclosure"
+      - "provide access to subscriber data"
+      - "disclose personal data to law enforcement"
+      - "without a court order"
+      - "provide decryption assistance"
+      - "given access to computerized data"
+      - "authorized officer conducting a search"
+      - "authorised officer conducting a search"
+      - "access to computerized data"
+      - "search and seizure"
+      - "intercept communications"
+      - "interception capability"
+      - "stored communications"
+      - "access to stored communications"
+      - "telecommunications data"
+      - "require the disclosure"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall provide", "shall disclose"]
+      advisory: ["should consider", "recommended", "encouraged", "may", "with judicial authorization"]
+    few_shot_examples:
+      - text: "Operators shall provide the competent authority with access to subscriber data and intercepted communications upon request, without the need for a court order."
+        finding: "YES"
+        reasoning: "Mandatory government access to personal data, explicitly without judicial authorization ('shall provide ... access ... without ... a court order')."
+      - text: "Authorities may request access to personal data only with prior authorization from a competent court."
+        finding: "NO"
+        reasoning: "Access is permissive and gated on judicial authorization; no requirement compelling disclosure or warrantless government access is established."

@@ -1,0 +1,41 @@
+# RDTII 2.1 Pillar 1 — Tariffs and Trade Defence
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 1
+name: "Tariffs and Trade Defence"
+indicators:
+
+  - id: "P1-I4"
+    name: "Trade defence measures on ICT goods"
+    definition: >
+      Trade defence measures including anti-dumping, countervailing duties
+      and safeguards on ICT-related goods imported by other economies.
+      Scored by count of measures: more than three = 1, three = 0.75,
+      two = 0.50, one = 0.25, none = 0.
+    keywords:
+      - "anti-dumping"
+      - "anti dumping"
+      - "countervailing duty"
+      - "countervailing duties"
+      - "safeguard measure"
+      - "safeguard duty"
+      - "trade defence"
+      - "trade defense"
+      - "provisional duty"
+      - "definitive duty"
+      - "dumping margin"
+      - "injury determination"
+      - "import duty"
+      - "tariff on"
+      - "ICT goods"
+      - "information and communications technology"
+    deontic_signals:
+      mandatory: ["shall impose", "shall apply", "is imposed", "shall levy"]
+      advisory: ["may impose", "may apply"]
+    few_shot_examples:
+      - text: "The Minister shall impose an anti-dumping duty on any ICT product where the margin of dumping causes material injury to a domestic industry."
+        finding: "YES"
+        reasoning: "A trade defence measure (anti-dumping duty) is imposed on ICT products ('shall impose an anti-dumping duty on any ICT product')."
+      - text: "No anti-dumping or countervailing measures are currently in force with respect to telecommunications equipment."
+        finding: "NO"
+        reasoning: "Explicitly states no trade defence measures are in force for telecom equipment."

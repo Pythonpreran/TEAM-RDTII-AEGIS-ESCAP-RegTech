@@ -1,0 +1,80 @@
+# RDTII-AEGIS — pinned runtime dependencies (derived from pyproject.toml).
+#
+# Mandatory reviewer flow (UN ESCAP RegTech Hackathon, Round 1):
+#
+#     git clone <repo>
+#     cd repo
+#     pip install -r requirements.txt
+#     python run.py --country SG --pillar 6
+#     # -> output.csv, output.json, logs/
+#
+# Everything in the "Core runtime" block below is light, pure-Python-ish, and
+# all the command-line entry point (run.py) needs to run end-to-end — including
+# the offline `--sample-dir` path (PDF text via pypdf, deterministic stub
+# classification, full 5-layer anti-hallucination verification, JSON/CSV export).
+#
+# The HEAVY / OPTIONAL BACKENDS at the bottom (Ollama open-weight models, Neo4j,
+# Qdrant, Playwright, Docling/Surya OCR, Scrapy, spaCy, PostgreSQL) are NOT
+# required for the CLI to produce output and are intentionally left commented
+# out so the mandatory reviewer flow stays fast and reliable. They are pinned
+# here for reproducibility and documented in README.md ("Open-source fallback").
+# Uncomment a block only when you want the corresponding live capability.
+
+# ---------------------------------------------------------------------------
+# Core runtime (required by run.py and the import-time pipeline)
+# ---------------------------------------------------------------------------
+pydantic==2.12.4
+pydantic-settings==2.12.0
+PyYAML==6.0.3
+openpyxl==3.1.5
+pandas==3.0.2
+pypdf==6.10.2            # offline --sample-dir PDF text extraction (no Docling)
+
+# API & orchestration spine (LangGraph is imported lazily; run.py works without
+# a live graph, but these are pinned so the FastAPI service and graph compile).
+fastapi==0.136.3
+uvicorn[standard]==0.34.0
+langgraph==0.2.62
+langchain-core==0.3.34
+httpx==0.28.1
+jinja2==3.1.6
+
+# Extraction / NLP / text utilities used across the pipeline.
+beautifulsoup4==4.12.3
+lxml==6.1.0
+rapidfuzz==3.11.0
+sqlalchemy==2.0.36
+
+# ---------------------------------------------------------------------------
+# Scanned-PDF OCR (optional but recommended) — enables `run.py --ocr on`
+# ---------------------------------------------------------------------------
+# EasyOCR is an open-source, PyTorch-based OCR engine. It uses an NVIDIA GPU
+# automatically when present (fast) and falls back to CPU otherwise, so the same
+# install runs on a GPU dev box and a reviewer's CPU-only laptop — no Docker, no
+# inference server. PyMuPDF rasterises PDF pages in-process (no Poppler needed).
+#
+#   pip install easyocr pymupdf
+#   # For GPU acceleration, install a CUDA build of torch first, e.g.:
+#   #   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+#
+# Without these, `--ocr auto` (the default) simply skips scanned/image PDFs; the
+# rest of the pipeline is unaffected. Pinned here for reproducibility:
+# easyocr==1.7.2
+# pymupdf==1.24.10
+# torch==2.6.0          # install the +cuXXX build from the pytorch index for GPU
+# torchvision==0.21.0   # must match the torch version/CUDA build
+
+# ---------------------------------------------------------------------------
+# Heavy / optional backends — NOT needed for `python run.py` to emit outputs.
+# See README.md "Open-source fallback". Models are swappable open-weight via
+# Ollama (AEGIS_CLASSIFIER_MODEL / AEGIS_REASONER_MODEL / AEGIS_EMBEDDING_MODEL).
+# ---------------------------------------------------------------------------
+# ollama==0.4.7              # open-weight LLM backbone (Llama 3.1 / Qwen 2.5 / BGE-M3)
+# playwright==1.49.1         # JS-rendered portal crawling (run `playwright install`)
+# scrapy==2.12.0             # portal crawling framework
+# docling==2.15.1            # native-PDF structural extraction (+ Surya OCR for scans)
+# qdrant-client==1.12.2      # Pass-1 semantic retrieval vector store
+# neo4j==5.27.0              # Evidence Graph system of record
+# psycopg[binary]==3.2.3     # PostgreSQL checkpointer / relational store
+# pgvector==0.3.6            # pgvector embeddings
+# spacy==3.8.3               # cross-reference NLP

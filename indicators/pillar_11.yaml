@@ -1,0 +1,137 @@
+# RDTII 2.1 Pillar 11 — Standards and Procedures
+# Source: ESCAP RDTII 2.1 Round 1 Database methodology sheet.
+framework: "RDTII 2.1"
+pillar: 11
+name: "Standards and Procedures"
+indicators:
+
+  - id: "P11-I1"
+    name: "Lack of transparent technical standards"
+    definition: >
+      Whether foreigners are not allowed to participate in standard-setting
+      bodies, or whether the standard-setting process is non-transparent.
+      A finding of YES indicates the restriction — lack of transparency
+      or foreign participation in standards.
+    keywords:
+      - "technical standard"
+      - "standard-setting"
+      - "standards body"
+      - "standards committee"
+      - "national standard"
+      - "participate in standards"
+      - "foreign participation"
+      - "standard development"
+      - "ICT standard"
+      - "standardization"
+      - "standardisation"
+      - "specifications"
+    deontic_signals:
+      mandatory: ["shall", "must", "established", "is enacted"]
+      advisory: ["may", "encouraged", "open to"]
+    few_shot_examples:
+      - text: "Membership of the National ICT Standards Committee is open to industry participants regardless of nationality or domicile."
+        finding: "NO"
+        reasoning: "Foreigners are allowed to participate in standard-setting ('open to industry participants regardless of nationality'), so the lack of transparency is absent."
+      - text: "Only locally registered companies shall be eligible to participate in the development of national telecommunications standards."
+        finding: "YES"
+        reasoning: "Foreigners are excluded from the standards process ('only locally registered companies shall be eligible'), indicating a lack of transparent standard-setting."
+
+  - id: "P11-I2"
+    name: "Self-certification limitations for product safety"
+    definition: >
+      Limitations on supplier's declaration of conformity (SDoC) for
+      product safety relating to radio transmissions and electromagnetic
+      compatibility (EMC/EMI). Scored: neither SDoC nor third-party
+      certification accepted = 1; SDoC not allowed but third-party
+      certification from MRA countries accepted = 0.5; SDoC is allowed
+      for foreign business = 0.
+    keywords:
+      - "self-certification"
+      - "declaration of conformity"
+      - "SDoC"
+      - "conformity assessment"
+      - "third-party certification"
+      - "product certification"
+      - "type approval"
+      - "radio equipment"
+      - "electromagnetic compatibility"
+      - "EMC"
+      - "EMI"
+      - "mutual recognition"
+      - "MRA"
+      - "certification body"
+      - "CAB"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall obtain", "shall be certified"]
+      advisory: ["may", "accepted", "recognized"]
+    few_shot_examples:
+      - text: "Telecommunications equipment shall be certified by a conformity assessment body accredited by the national accreditation authority; supplier's declaration of conformity is not accepted."
+        finding: "YES"
+        reasoning: "Self-certification (SDoC) is not allowed ('supplier's declaration of conformity is not accepted'); mandatory third-party certification required."
+      - text: "Manufacturers may demonstrate compliance with radio equipment standards through a supplier's declaration of conformity in accordance with international practice."
+        finding: "NO"
+        reasoning: "Self-certification (SDoC) is permitted for radio equipment compliance."
+
+  - id: "P11-I3"
+    name: "Product screening and testing requirements"
+    definition: >
+      Requirements that ICT products undergo mandatory screening or testing
+      before being placed on the market, beyond what international standards
+      require. Scored: measure in place and used = 1; measure in place but
+      third-party testing results accepted = 0.5; no requirement = 0.
+    keywords:
+      - "product testing"
+      - "product screening"
+      - "mandatory testing"
+      - "testing requirement"
+      - "test laboratory"
+      - "testing facility"
+      - "pre-market testing"
+      - "market approval"
+      - "tested and approved"
+      - "local testing"
+      - "in-country testing"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall be tested", "shall undergo"]
+      advisory: ["may", "accepted"]
+    few_shot_examples:
+      - text: "All ICT equipment intended for sale shall undergo testing at a locally accredited laboratory before being placed on the market."
+        finding: "YES"
+        reasoning: "A mandatory local testing requirement is imposed ('shall undergo testing at a locally accredited laboratory')."
+      - text: "Test results from any internationally accredited laboratory are accepted without the need for local retesting."
+        finding: "NO"
+        reasoning: "No local testing requirement; international test results are accepted."
+
+  - id: "P11-I4"
+    name: "Deviation from international encryption standards"
+    definition: >
+      Requirements or known cases of deviation from international
+      encryption standards (ISO, IEC, ITU, FIPS, AES, TDES, ECC) —
+      for example, mandating proprietary or national encryption algorithms
+      instead of internationally recognized ones.
+    keywords:
+      - "encryption standard"
+      - "encryption"
+      - "cryptographic standard"
+      - "national encryption"
+      - "proprietary algorithm"
+      - "encryption algorithm"
+      - "AES"
+      - "FIPS"
+      - "ISO"
+      - "IEC"
+      - "ITU"
+      - "encryption requirement"
+      - "approved encryption"
+      - "approved algorithm"
+      - "cipher"
+    deontic_signals:
+      mandatory: ["shall", "must", "required to", "shall use", "shall comply"]
+      advisory: ["may", "recommended"]
+    few_shot_examples:
+      - text: "All electronic communications systems deployed within the country shall use the national encryption algorithm SM4 instead of international standards."
+        finding: "YES"
+        reasoning: "A deviation from international encryption standards is mandated ('shall use the national encryption algorithm SM4 instead of international standards')."
+      - text: "Encryption products shall conform to internationally recognised standards including AES-256 and equivalent algorithms approved by ISO."
+        finding: "NO"
+        reasoning: "No deviation; compliance with international encryption standards (AES-256, ISO) is required."
